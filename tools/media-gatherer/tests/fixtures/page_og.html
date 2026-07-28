@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+  <title>Harbour at Dusk — Example Gallery</title>
+  <meta property="og:image" content="/img/harbour-full.jpg">
+  <meta property="og:image:width" content="2000">
+  <meta property="og:image:height" content="1333">
+  <meta name="twitter:image" content="https://cdn.example.org/img/harbour-card.jpg">
+  <link rel="image_src" href="https://cdn.example.org/img/harbour-legacy.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "name": "Harbour at Dusk",
+    "image": ["https://cdn.example.org/img/harbour-jsonld.jpg"],
+    "thumbnailUrl": "https://cdn.example.org/img/harbour-tiny.jpg"
+  }
+  </script>
+</head>
+<body>
+  <img src="/assets/logo.svg" width="40" height="40" alt="site logo">
+  <img src="/img/harbour-inline.jpg"
+       srcset="/img/harbour-800.jpg 800w, /img/harbour-1600.jpg 1600w"
+       width="1600" height="1067" alt="Harbour at dusk">
+  <a href="/works/one">One</a>
+  <a href="/works/two#notes">Two</a>
+  <a href="https://elsewhere.example/off-site">Off site</a>
+  <a href="mailto:someone@example.org">Mail</a>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DeviantArt: Favourites by spiritbalm</title>
+    <link>https://www.deviantart.com/spiritbalm/favourites</link>
+    <description>DeviantArt RSS</description>
+    <atom:link rel="next" href="https://backend.deviantart.com/rss.xml?type=deviation&amp;q=favby%3Aspiritbalm&amp;offset=60" />
+    <item>
+      <title>Tidepool Study</title>
+      <link>https://www.deviantart.com/kelpwright/art/Tidepool-Study-901234567</link>
+      <guid isPermaLink="true">https://www.deviantart.com/kelpwright/art/Tidepool-Study-901234567</guid>
+      <pubDate>Tue, 14 Jan 2025 09:12:00 PST</pubDate>
+      <media:title type="plain">Tidepool Study</media:title>
+      <media:keywords>ocean, study, watercolour</media:keywords>
+      <media:rating>nonadult</media:rating>
+      <media:credit role="author" scheme="urn:ebu">kelpwright</media:credit>
+      <media:copyright url="https://www.deviantart.com/kelpwright">Copyright kelpwright</media:copyright>
+      <media:thumbnail url="https://images-wixmp.example/f/thumb150/tidepool.jpg" height="150" width="118" />
+      <media:thumbnail url="https://images-wixmp.example/f/thumb300/tidepool.jpg" height="300" width="237" />
+      <media:content url="https://images-wixmp.example/f/full/tidepool.jpg" height="2400" width="1900" medium="image" />
+      <dc:creator>kelpwright</dc:creator>
+    </item>
+    <item>
+      <title>Signal Fire</title>
+      <link>https://www.deviantart.com/nocturnalis/art/Signal-Fire-812345678</link>
+      <guid isPermaLink="true">https://www.deviantart.com/nocturnalis/art/Signal-Fire-812345678</guid>
+      <pubDate>Mon, 06 Jan 2025 22:40:00 PST</pubDate>
+      <media:title type="plain">Signal Fire</media:title>
+      <media:credit role="author" scheme="urn:ebu">nocturnalis</media:credit>
+      <media:thumbnail url="https://images-wixmp.example/f/thumb150/signal.png" height="150" width="150" />
+      <media:content url="https://images-wixmp.example/f/full/signal.png" height="1600" width="1600" medium="image" />
+      <dc:creator>nocturnalis</dc:creator>
+    </item>
+    <item>
+      <title>Literature: On Low Tide</title>
+      <link>https://www.deviantart.com/kelpwright/journal/On-Low-Tide-700000001</link>
+      <guid isPermaLink="true">https://www.deviantart.com/kelpwright/journal/On-Low-Tide-700000001</guid>
+      <pubDate>Sun, 05 Jan 2025 11:05:00 PST</pubDate>
+      <media:credit role="author" scheme="urn:ebu">kelpwright</media:credit>
+      <dc:creator>kelpwright</dc:creator>
+    </item>
+  </channel>
+</rss>

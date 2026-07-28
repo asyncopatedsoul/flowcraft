@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "media-gatherer"
+version = "0.1.0"
+description = "Gather media from public websites and APIs into a content-addressed store"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []  # standard library only, on purpose
+
+[project.scripts]
+media-gatherer = "media_gatherer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["media_gatherer*"]
